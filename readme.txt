@@ -3,9 +3,9 @@ Contributors: savvasha
 Donate link: https://bit.ly/3NLUtMh
 Tags: image upload, restrict upload size, media settings, upload restrictions, image dimensions
 Requires at least: 5.3
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0
+Stable tag: 1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,10 @@ After activating the plugin, navigate to **Settings > Media** in your WordPress 
 
 == Changelog ==
 
+= 1.1 =
+* Tested up to WordPress 7.1.
+* DEV: Codebase brought in line with WordPress Coding Standards; no functional changes.
+
 = 1.0 =
 * Initial release.
 * Added minimum width and height settings for images.
@@ -51,6 +55,9 @@ After activating the plugin, navigate to **Settings > Media** in your WordPress 
 * Custom error messages for failed uploads.
 
 == Upgrade Notice ==
+
+= 1.1 =
+Tested up to WordPress 7.1 and brought in line with WordPress Coding Standards. No functional changes.
 
 = 1.0 =
 Initial release. Ensure minimum image upload dimensions directly from your WordPress Media Settings page.
