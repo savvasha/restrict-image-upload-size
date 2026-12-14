@@ -5,7 +5,7 @@ Tags: image upload, restrict upload size, media settings, upload restrictions, i
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1
+Stable tag: 1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,10 @@ After activating the plugin, navigate to **Settings > Media** in your WordPress 
 
 == Changelog ==
 
+= 1.2 =
+* Fix: Removed a function call that is deprecated in PHP 8.5 and triggered a notice on every upload.
+* Tested up to WordPress 7.2.
+
 = 1.1 =
 * Tested up to WordPress 7.1.
 * DEV: Codebase brought in line with WordPress Coding Standards; no functional changes.
@@ -55,6 +59,9 @@ After activating the plugin, navigate to **Settings > Media** in your WordPress 
 * Custom error messages for failed uploads.
 
 == Upgrade Notice ==
+
+= 1.2 =
+Fixes a deprecation notice on PHP 8.5. Tested up to WordPress 7.2.
 
 = 1.1 =
 Tested up to WordPress 7.1 and brought in line with WordPress Coding Standards. No functional changes.

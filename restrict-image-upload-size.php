@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Restrict Image Upload Size
  * Description: Prevents users from uploading images smaller than a specified dimension.
- * Version:     1.1
+ * Version:     1.2
  * Author:      Savvas
  * Author URI:  https://profiles.wordpress.org/savvasha/
  * License:     GPL v2 or later
@@ -100,7 +100,6 @@ function rius_restrict_image_upload_size( $file ) {
 	// Verify the MIME type of the file to confirm it's an image.
 	$finfo     = finfo_open( FILEINFO_MIME_TYPE );
 	$mime_type = finfo_file( $finfo, $file['tmp_name'] );
-	finfo_close( $finfo );
 
 	// Proceed only if the file is an image based on MIME type.
 	if ( strpos( $mime_type, 'image/' ) === 0 ) {
